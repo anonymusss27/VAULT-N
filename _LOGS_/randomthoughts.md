@@ -1,16 +1,32 @@
+Hot take : Gender reveal should be illegal all over the world. It used to be the East aborting young girls, now it's the West doing the same thing but with boys. Not to sound controlling, but you are not fit to be parent if you think your child's chance at life is yours to choose simply because of its gender, even if you're the one who gives birth. If you didn't know the gender of the baby, you would never consider aborting unless your life was at risk, which is how I think it should be.
+
+It'll never stop being funny how mid-30s women complain about social stigma against their age. They're allowed all sorts of shallow preferences : height, face, money, interests, sexual compatibility and so much more... But god forbid a man who has a preference for fertile age women with a healthy body who doesn't just want to settle after having all the fun in early twenties. The goal is to be the man a girl would "waste her twenties on". Anything later is just a trap for conditional love & exploitation. Sure, it's misogynist to call middle aged ladies "expired", but it's not like there was no thinking behind it.
+
+When you lie about something you don't want to lie about, your mind will justify it as truth
+
+"Men should call out casual misogyny" Nah, keep it to the individual. Also, don't just expect 1/2 of the population to be come your knights when you casually bash them on your daily vocabulary.
+
+the people that need to hear it will reject it just because it goes against what they are emotionally attached to. It’s like trying to reason your way out of an extreme emotion, such as hate. And the average woman hates men so you can’t really talk to them even if what you say makes sense.
+
+women: " we can do it too " 
+men: " then do it " 
+women: " no "
+
+Misandry is literally reaching politics but feminists won't admit it's a real thing. This is not the society, specifically generation of girls, that I imagined we would live in.
+
 Misandry is increasingly visible, and men need to be proactive about recognizing it rather than waiting until it affects them personally. Learn to identify disrespect, double standards, and narratives that diminish men, and have the discernment to separate legitimate criticism from hostility. Strengthen your character, know your worth, establish boundaries, and be intentional about the people and environments you allow into your life. Awareness gives you options; preparation gives you power. Don’t wait to respond to what you could have recognized and addressed early.
 
-Entire female-led movements are aimed at legalizing at-will third term abortions BUT GOD FORBIG cortical labs builds a revolutionary technology that uses DEAD steam cells to run binary software.
+Entire female-led movements are aimed at legalizing at-will third term abortions BUT GOD FORBID cortical labs builds a revolutionary technology that uses DEAD steam cells to run binary software.
 
 a country that can’t attract enough volunteers to defend it is probably not worth defending.
 
 They ask for forgiveness when they still need to use you 🙏 stay aware
 
-We're all about making our girls all the more bitchy, assertive & disrespectful while conditioning boys to make way for others to shine. Isn't it about time we taught some confidence to boys too? Especially when their bodies are literally built for that...
+We're all about making our girls all the more bitchy, assertive & disrespectful while conditioning boys to make way for women to shine. Isn't it about time we taught some confidence to boys too? Especially when their bodies are literally built for that...
+
+Women grow up with role models who are beautiful, smart, confident, assertive & self-respecting. Men grow up to find role models that either hate women, or put women at the very center of their role. Never have I seen a male role model who genuinely empowers boys & makes them focus on themselves., find confidence, get to know their worth, boundaries, recognize unequal treatment & overall just build a life that others would rather join into. Boys just cannot be the ones choosing, can they? It's whatever society & women tell them apparently. If this isn't a big deal, just imagine a world where girl's grow up with role models whose worth is dependent on how they treat men...would the reaction be the same? My personal hero has been Jonny Kim, son to immigrants, struggling financially & emotionally, joined the military, did a maths degree at the same time, then went on to complete medical school, won awards, learned flight, became an air surgeon...and is now working with NASA to visit Mars. He didn't have the unlimited scholarships that women never have to earn like men, he never had anyone to back him up, his own father was abusive, he has killed lives, saved lives and is now looking for life outside the fuckin planet.
 
 If u have to even ask, just leave her. Im not here to negotiate. Do it or stay with them. U know ur value and those around u. If they choose not to see ur value in comparison to their so called friends, you don’t need them
-
-The clansy saga went from “abortion is not murder” to “murder is not murder” 🥀🥀🥀
 
 Is it sexist if a scholarship is only open to women?
 Yes. There is no two ways about this. Unless your definition of sexism only allows for discrimination against women, it is sexist.
@@ -21,24 +37,18 @@ Clearly in the past there was a strong imbalance in favor of men, but this imbal
 That all having been said, this foundation has every right to be sexist in how it doles out its money. It's their money, and it is not inherently good or bad for someone to favor a group of people in how they use their money. But it is also everyone else's right to think that favoring one group of people over another for an arbitrary reason like the sex they were born as is unethical.
 
 Society does not care about men. Realize that society needs to keep making more people ( babies ) or it will cease to exist. Everything is designed to keep the babies coming and the women healthy so they can produce more  
-babies. Of course the kids are eventually sent to school so they can create "jobs" for female teachers who will of course treat the boys fairly and equally ( oh yeah - that will happen ) ... In every country - men have their time - they fight the wars to gain the territory and get society established - then they are consigned to the scrap heap of history - society's mistreatment of men is evident everywhere - in every developed country - women have much longer life expectancies - mostly because they are not expected or required to do any type of work that might be hazardous - shelters for homeless or battered men are extremely rare or nonexistent and diseases primarily affecting men are generally ignored or receive barely fractions of the funds devoted to women's healthcare. In any healthcare or pension system the people who contribute the least and receive the most benefits are women ( generally on the order of 80% of the benefits for 20% or less of the contributions ) . I have known many women who never worked more then a few years over their entire working life but any man who tried that would have starved to death long ago. Yep - I studied sociology in university - it can be a real eye-opener if you look beyond the mass media depictions of women.
+babies. Of course the kids are eventually sent to school so they can create "jobs" for female teachers who will of course treat the boys fairly and equally ( oh yeah - that will happen ) ... In every country - men have their time - they fight the wars to gain the territory and get society established - then they are consigned to the scrap heap of history - society's mistreatment of men is evident everywhere - in every developed country - women have much longer life expectancies - mostly because they are not expected or required to do any type of work that might be hazardous - shelters for homeless or battered men are extremely rare or nonexistent and diseases primarily affecting men are generally ignored or receive barely fractions of the funds devoted to women's healthcare. In any healthcare or pension system the people who contribute the least and receive the most benefits are women ( generally on the order of 80% of the benefits for 20% or less of the contributions ) . I have known many women who never worked more then a few years over their entire working life but any man who tried that would have starved to death long ago. it can be a real eye-opener if you look beyond the mass media depictions of women.
 
-Thank you for what is an excellent answer. The vast majority of empowerment programs, gender exclusive funds like Scholarships/ grants and favor women. It is true men also pay the majority for these programs. For several decades about 57% of college students have been women but society refuses to address it. They’d rather spend billions on “initiatives” aimed at empowering women in specific Academic fields such as Science, Technology, History, Law etc. Fields that men are underrepresented in are never addressed.
-Men are encouraged to be Soldiers who are draft eligible and women arent. They are also the ones expected to do the dangerous jobs in society like working in Construction, nuclear plants, mining etc. Perhaps the worst part, in my opinion, is that society only acknowledges gender differences when its convenient. For example, society points out how men&women should have different physical requirements due to different physical characteristics. but research shows both also have differeent maturation processes. for example, girls tend to develop verbal/communication skills earlier while boys learn visual and analytical skills first. Girls tend to be more sedentary and relaxed at an earlier age, boys tend to be more hyperactive. But school early on focuses overwhelmingly on the skills boys develop later rather than earlier. Only acknowledge gender differences when it helps Women.
-
-Others have argued that it is not sexism on the grounds that it would only be sexist in an equal system. That is a different definition, but let's go with it.
-
-Academically, women outperform men by every metric. They achieve higher average GPAs in high school.
+The vast majority of empowerment programs, gender exclusive funds like Scholarships/ grants and favor women. It is true men also pay the majority for these programs. For several decades about 57% of college students have been women but society refuses to address it. They’d rather spend billions on “initiatives” aimed at empowering women in specific Academic fields such as Science, Technology, History, Law etc. Fields that men are underrepresented in are never addressed.
+Men are encouraged to be Soldiers who are draft eligible and women arent. They are also the ones expected to do the dangerous jobs in society like working in construction, nuclear plants, mining etc. Perhaps the worst part, in my opinion, is that society only acknowledges gender differences when its convenient. For example, society points out how men & women should have different physical requirements due to different physical characteristics. but research shows both also have differeent maturation processes. for example, girls tend to develop verbal/communication skills earlier while boys learn visual and analytical skills first. Girls tend to be more sedentary and relaxed at an earlier age, boys tend to be more hyperactive. But school early on focuses overwhelmingly on the skills boys develop later rather than earlier. Only acknowledge gender differences when it helps Women.
 
 most people get in a relationship to avoid boredom and loneliness, then build a whole narrative around their supposed “love” story. Or it’s physical attraction in disguise.
 Most romantic relationships fail for a reason, while friendships usually don’t. So I’d say : focus on developing real connections with people, not on the label “romance” or “love”.
 
 The gender disparity in elementary school plays a HUGE part. It was clear for me very early on that girls are favored for absolutely everything. Boys are constantly punished as a group, and verbally told they are worse from a very young age. Not to mention that girls are graded better for the same work, and then that is used to justify their discrimination. This is all in a critical phase of boys development, where it becomes clear to them that why should they even bother trying if the system is rigged against them. That then explains the behavior that you see in later years. It’s really, really sad
 
-Man insults/blames women : misogyny
-Woman insults/blames man : just a dumb person
 If misandrist women are just "bad people", then misogynist men are also bad people that simply need to be avoided. One is treated like a disease while the other is justified beyond reason. 
-Don't look for validation from these condescending female-domination lovers. Just don't. Don't even ask for their opinion, don't get interested.
+Don't look for validation from these condescending femdom lovers. Just don't. Don't even ask for their opinion, don't get interested.
 
 If it's not a yes, it's a no.
 
@@ -109,8 +119,6 @@ I don't see how anyone who believes in my body my choice can stand to defend con
 
 "Well fight for your issues then." Says that while actively trying her best to downplay and fight against the very issues men are pointing out.
 
-Girls do actually like nice guys, but only if the guy is nice to her and mean to everyone else.
-
 -century old issues that affect men
 - starts affecting women
 -WOMEN'S HEALTH & BODIES ARE IGNORED & OPPRESSED BY THE PATRIARCHY!!!
@@ -161,8 +169,6 @@ Women are taught entitlement & expectations
 Men are taught guilt & servitude.
 Wait... I've heard this one before...isn't this the same script women were conditioned to be okay with for centuries?
 
-So if she is super quiet afterwards and gets all sleepy, don’t worry, you didn’t bore her, she just had a really good time. She’ll show you later how good it was by reciprocation. And if she doesn’t, she’s an asshole and you should leave him immediately.
-
 The ‘funny’ thing is women only care about clean, air conditioned office, high paying equality. They have zero concern for the gender imbalances in brick-laying, oil rig workers, ditch digging, sewer workers, garbage disposal and more.  
 Funny that… under no circuimstance do western women have it harder.
 
@@ -170,7 +176,7 @@ Funny that… under no circuimstance do western women have it harder.
 
 - It's very simple. The feminist agenda is to diminish male issues and to have as much focus, and funding, as possible on female issues. The way it's phrased is that female issues are a problem for society to solve because of the "debt" owed to women, while male issues are the result of personal failings, in spite of privilege. It's the same in a lot of areas of society, in health, both physical and mental, education, the labour market and the justice system, to name a few....
 
-Feminism only really exists in air-conditioned offices & loads gynocentric framworks made to boost women to unearned credit.
+Feminism only really exists in air-conditioned offices & loads gynocentric frameworks made to boost women to unearned credit.
 
 feminism was actually created by a satanic woman, and was funded by the Rockefellers to lower fertility rate. It’s sold the women as “freedom” but it’s actually just control. Forced marriages were not an issue in America that was other countries and their religious beliefs such as Islam which actually oppresses their women. (Has nothing to do with feminism) we’re talking about America right now; Again if you don’t want to get married that’s okay, but it’s marketed to women that it’s an “achievement” to be independent and support yourself financially and have no husband, no children, and be alone and “happy” which is unrealistic in this economy (all planned btw) which is why they want to push that propaganda on women that it’s somehow empowering to not want to be a mom, and a wife. Also just a question, if your husband loves you and supports you, why don’t you want to cook for him and relax at home?
 
@@ -181,8 +187,6 @@ I think we should stop saying “not all men” and start saying “not most men
 Its amazing when you think the most dangerous place for a baby to be in its mother's body and then when it's born in its mother's arms, but it's the men and boys who need to change, who are educating the Boys? Boys have more respect for girls and women than women or girls have for boys, and the further a girl goes through education the more severe her behavior becomes towards boys and men, the statistics are out there and fair play to you guys you bring it to the forefront.
 
 No issue with anti-mysogyny lessons, but 100% agree that boys need to learn to love themselves to and girls also need to be taught that its not ok to treat men however you can get away with. There def needs to be both.
-
-[](https://www.instagram.com/p/DfUqEMhIu_M/c/18672536782032690/)
 
 A historically popular saying (which is still being used) is “Real men don’t hit women”, which in itself is sexist because they perpetuate the sexist notion of “real men” and “boys” placing negative connotation on both. “Feminists” will add negativity to the saying with “Men are misogynists because they hit women anyway”.  
 Then if you tell women “Teach women not to hit men”, they’ll rebut with “Women aren’t violent” or “Women can’t harm men”. Both of which are also sexist notions: internalized misogyny and misandry. The irony is, women can physically assault men at anytime without any repercussions, and it is pervasively seen as a joke, or with people viewing the woman as the victim, despite men being the ACTUAL victims.  
@@ -212,19 +216,17 @@ True gender equality cannot mean erasing one half of the population from the con
 
 sticks and stones may break my bones, but there will always be something to offend a feminist.
 
-"men commit 90% of all crime" uhhh no they don't. I don't remember 1/2 of the population commiting atrocities. And i sure don't remember them being the sore entitled losers modern women have become.
+"men commit 90% of all crime" uhhh no they don't. I don't remember 1/2 of the population commiting atrocities. And i sure as hell don't remember any of them being the sore entitled losers modern women have become. Sure, the 0.1% of men who commit violent crimes, comprise 90% of all violent crimes. Not a strong point. Next.
 
-We already have a culture that cheers for and argues for the rights of mothers to eliminate their children. The differ
+We already have a culture that cheers for and argues for the rights of mothers to eliminate their children. The difference is this time there is no backlash.
 
-If we can justify killing of pre born there is no surprise for post born, the reasoning: wellbeing of mother, the children isn't a priority, husbands have no say.
+If we can justify killing of the unborn there is no surprise for the born, the reasoning: wellbeing of mother, the children isn't a priority, husbands have no say. I partially agree with that, but that should also mean the husband has zero responsibility up until the day of birth. He owes nothing, he should be able to step away from fatherhood just as fancily as the woman is able to.
 
 is you're idea of "getting away with rape" is not being able to destroy a man's life for an obviously false claim? Not immediately believing women without facts?
 
 "Are you guys for real?" Attempt to discredit and implicate an entire category of people who disagree with feminism by false incredulity. Here's a piece of genuine incredulity for you: are you gals for real?
 
 society is full of idiots that don't understand how to apply labels and only see a weapon to silence people that disagree with them.
-
-The amount of assaults committed by women that aren't reported , massive numbers as men either brush it as they are taught to do by society, or embarrassed to report
 
 Never let anyone get a reaction out of you. Any person nowadays can manufacture a version of events that paints you the villain by simply highlighting your emotionally charged response
 
@@ -253,32 +255,26 @@ But only after you are dead.
 Your government lies to you everyday,
 poor soldier.
 
-"The bar is below freezing" YOU CAN LITERALLY HATE MEN AND STILL SOMEHOW FIND LOYAL BF TO EXPLOIT.
+"The bar is below freezing" YOU CAN LITERALLY HATE MEN AND STILL SOMEHOW FIND A LOYAL BF TO EXPLOIT.
 
 "Globally women don't have rights" THERE ARE MILLIONS-(almost)BILLIONS of men who are LITERAL slaves. Yet, complaining about the female form of it is celebrated while the male victims are taken for granted.
 
 Do you want to hear my answer or do you just want to push my narrative? It's always what you want to see, what fits your narrative.
 
-
 Correct the wise and you've gained a friend. Correct a fool and you've gained an enemy.
 
-feminism is all about pushing their female fantasy / misandrist agenda without having to face scrutiny, either by gaslighting, downplaying or conditioning society to tolerate their cowardly behavior.
-
-There are no ugly men, only women with poor eyesight.
-
-feminism : fixing issues exclusively under the guise of victimhood, guilt-tripping & using cowardice language : "historically" "statistically" "disproportionaly" "systematic", simply because women are affected more than men, essentially making male victims disappear.
+feminism is all about pushing their female fantasy / misandrist agenda without having to face scrutiny, either by gaslighting, downplaying others or conditioning society to tolerate their cowardly behavior.
 
 feminism : teaching tolerance of double standards & empowering entitlement in young females.
 
 videogame/movie presents a beautiful attractive woman fulfilling the male fantasy : "PATRIARCHY! OBJECTIFICATION! NOT WHAT A REAL WOMAN LOOKS LIKE!"
-
 also when studio presents a tall handsome man fulfilling the femcell fantasy : "STOP BEING INSECURE! GO TO THERAPY! READ A  BOOK! INCEL!"
+
+"Accept what you get" is the new message from modern feminism to young boys.
 
 they wanna bring us down to their level.
 
 just say "what are you even talking about" when a loser starts tweaking if you're simply not falling for his/her narrative
-
-It's always "social conditioning" if women do things different to the feminist agenda...but when a man has no other option than to get treated like shit, or at the very least not reciprocated in the way he deserves...then it's "he's exactly where he wants to be"
 
 stripping women of their agency when they do evil things is ironically sexist to both men & women, reducing women down to incapable puppies of society, always having a man to blame.
 
@@ -289,8 +285,6 @@ Feminism is the belief that women should have authority without accountability w
 If you let someone dictate you, it's because deep down you still believe that they can.
 
 A fool sees another man's downfall as a topic of discussion. A wise man sees it as warning to himself.
-
-Don't chase, attract...by becoming the person you want to attract
 
 Nobody is busier than someone who doesn't like you
 
@@ -309,13 +303,11 @@ Too much attention makes a donkey think he's a lion.
 
 The pain of starting is nothing compared to the pain of regret.
 
-In life. the real risk is not taking any risk. Because total safety is an illusion, the new safety lies in taking intelligent risks
-
-A friend to all is a friend to none
+In life. the real risk is not taking any risk. Because total safety is an illusion, the new safety lies in taking intelligent risks.
 
 Something EVERY SINGLE guy has to learn in his life time. You will never see it the same. You will never make yourself a fool by trying too much again. You will never lose time because you invest it into someone that doesn't even want it. A woman that truely likes you WILL NEVER MAKE IT TOO HARD FOR YOU. She might not make it too easy, but she will NEVER make it too hard for you.
 
-Getting in a relationship does not mean she loves you. Words are arbitrary. Body language matters, commitment & reciprocation means more than one might think.
+Getting in a relationship does not mean she loves you. Words are arbitrary. Body language matters, commitment, acts & reciprocation means more than one might think.
 
 Never allow someone else's discomfort to prevent you from going you on your journey. Those who are meant to be on your journey will join you on your journey
 
@@ -329,8 +321,7 @@ If your mind is constantly filled with negativity, comparison and self doubt eve
 
 The normal civilian has nothing to hide yet they spy on them, the politicians hide everything yet they remain unchecked
   
-Your emotions are not  
-enemies, they're messengers.  
+Your emotions are not enemies, they're messengers.  
 
 Be okay with losing someone who is okay with losing you.
 
@@ -338,60 +329,35 @@ Never tell a person to be strong when they come to you to be weak. When a person
   
 Fear points toward what matters most to you.  
   
-Anger reveals where  
-your boundaries were ignored.  
+Anger reveals where your boundaries were ignored.  
   
 Anxiety often shows up when your mind is living too far ahead instead of being present where your feet actually are.  
   
-And motivation comes and it goes.  
-  
+Motivation comes and it goes.  
 It's unreliable. The real thing that changes your life is your habits.  
   
 The small things you do consistently shape who you become far more than temporary bursts of inspiration ever will.  
   
 Your past is not your identity.  
-It's a lesson, a chapter, something to learn from, not a place to build a permanent home.  
-  
-And when someone triggers you, pay attention before reacting. Sometimes people expose wounds we didn't even realize we're still healing. The reaction is information.  
-  
-Also, control is mostly an illusion.  
-  
-You can't control every outcome, every person, or every situation.  
-  
-But you can control how you respond.  
-  
-You can control your  
-Choices, your mindset, and the energy you bring into your life.  
-  
-At the end of the day, it’s simple;  
-  
-Your thoughts shape your reality.  
-  
-Your habits shape your future.  
-  
-And your choices shape the person you become.
+It's a lesson, a chapter, something to learn from, not a place to build a permanent home. But that doesn't mean people ought to accept you.
 
+And when someone triggers you, pay attention before reacting. Sometimes people expose wounds we didn't even realize we're still healing. The reaction is information.  
 
 Love without choosing you back is just pain wearing a memory. Let them go, not because you lost faith in them, but because you will find faith in yourself. Love yourself. Don't beg for a place in someone's life who isn't sure they want you in it. If they need distance, respect that. but don't stand in the doorway of a relationship they already waked out of.
 
 Children who have never known peace and children who have never known war have different values!
 
-
 Jack of all trades,
 master of none, 
 but often times better than master of one
 
-Dunning Kruger Effect
-
 You can be the most sexist, homophobic & racist people of all, yet if you're sexually attractive, society will make efforts to justify you and pretend that your personality is makes you an ally.
 
-Extreme black&white : if you criticize someone, people assume you're against him. ( e.g. If one disagrees with parts of feminism, he will be immediately labeled a misogynist/incel )
+Extreme black & white : if you criticize someone, people assume you're against him. ( e.g. If one disagrees with parts of feminism, he will be immediately labeled a misogynist/incel )
 
-
-The pursuit of connection will never be worth the  surrendering of power. Any personal information can be used as a weapon once things break off
+The pursuit of connection will never be worth the surrendering of power. Any personal information can be used as a weapon once things break off
 
 Modern pseudo-feminism is the belief that women should have authority without accountability while men should have accountability without authority. If a woman gets her way, she's empowered. If she doesn't get her way, she's oppressed. Meaning that a woman's success is her own while her failures are always some else's fault.
-
 
 The poor man works non stop.
 The rich man lives off the poor man's labor.
@@ -403,38 +369,14 @@ The doctor sends a bill to all six
 The criminal terrifies all seven
 The politician lives like a king off of all six
 
-
 If you know exactly what you want become in life, you will become that, and that is your punishment. 
 
-
-
-
-
 There aren't many concepts that can have as big of an impact on healing as understanding the zero-sum mentality.  
-  
 They don't believe there can be two winners.  
-  
 If one person wins, another person always has to lose.  
-  
 So when they see anything positive happen to you, they feel like they're losing.  
-  
 And because of that, they'll often do everything they can to sabotage it.  
-  
 Once you understand this, so many questions get answered about why they were treating you the way they were.  
-  
-If you need someone to talk to about all of this, you can always send me a DM or schedule a session with me.  
-  
-My team and I help people heal from narcissistic abuse, and many of us have experienced it ourselves, so we're here if you need us.
-
-
-
-
-
-
-
-
-
-
 
 Our world is not divided by race, color, gender or religion. Our world is divided by wise people and fools. Fools divide themselves by race, color, gender and religion.
 
@@ -444,7 +386,7 @@ Be a disappointment to people who expect you to stay quiet, be a disappointment 
 
 Everyone wants Spider-Man, but no one notices Peter Parker.
 
-Don't call yourself a good person unless your morality has been tested
+Don't call yourself a good person unless your morality has been tested.
 
 The child who obeys you out of fear will one day lie to you for freedom.
 
@@ -454,32 +396,21 @@ efforts are useless when your face is ugly
 
 “Met you too soon “ is code for, “ I want to see other people “
 
-I still want my freedom “she wants to sleep around for a bit before settling down”
+I still want my freedom = “she wants to sleep around for a bit before settling down”
 
-
-Fromm argued that most people are trained to focus on being desirable rather than becoming capable of loving.  Love was treated as a matter of luck, chemistry, or finding the right person.  
+Most people are trained to focus on being desirable rather than becoming capable of loving. Love is treated as a matter of luck, chemistry, or finding the right person.  
   
-He insisted that this view was mistaken. Love, he wrote, is an art that requires discipline, patience, concentration, and humility. For Fromm, the root of the problem is existential. Human beings are aware of their separateness. We know we are alone inside our own minds, and that awareness creates anxiety.  
-  
-Love is the mature response to this condition. It is the active practice of care, responsibility, respect, and knowledge toward another person. He warned that in a market-driven society, relationships easily become transactions.  
+Love is the mature response to this condition. It is the active practice of care, responsibility, respect, and knowledge toward another person. In a market-driven society, relationships easily become transactions.  
   
 People begin to evaluate partners the way they evaluate products. When love becomes an exchange of value, it collapses under pressure. Repeated failure in love may not be about choosing the wrong person. It may reflect that loving well is a skill few people are ever taught to develop.
-
-
-
-
-
-People strive to be loved; if that fails, they want to be admired; if that fails, they want to be feared; if that fails, they want to be hated. For better to be hated than ignored.
 
 Don't be idealistic, be realistic. Don't look for compromise, look for reciprocity. Take your time and don't sacrifice yourself over a person who doesn't want you. Take your time and find a someone that wants you back, the actions will let you know.
 
 Just because your pain is understandable doesn’t mean your behavior is acceptable
 
-Reciprocity is everything. Cherish this balance if you’re an over giver. Remember u deserve the same love too. *note to self.
+Reciprocity is everything. Cherish this balance if you’re an over giver. Remember u deserve the same love too.
 
 Your normal day is someone's dream day.
-
-Nobody is too busy, you're simply not their priority.
 
 "gifted" kids usually just got exposed earlier
 
@@ -487,9 +418,7 @@ In a society where everyone is guilty, the only crime is getting caught.
 
 It's better to appear strange to others than be a stranger to yourself
 
-A lot can be learned about one's character from how he treats quiet people.
-
-pressure kills what passion built
+Pressure kills what passion built
 
 Love is giving someone the ability to destroy you and trusting they won't use it.
 
@@ -497,13 +426,7 @@ Your ability to feel other people's pain doesn't mean it's your responsibility t
 
 Slaves used to work all day with no pay, but they were given food and shelter. Now we work all day, get paid but we spend it all on food and shelter. The chains changed, the prisons didn't. If you must work endlessly just to survive, is that really freedom? You're told to be "grateful" for weekends while elites buy back their time with your labor. Endless debt, taxes, constant new products, new trends to always suck away your income. Schools teach obedience, not freedom. Jobs trade your time, not your value. Society calls struggle "normal". You spend a lifetime buying necessities, while they own the companies that sell them. You're not working for yourself, you're working for them. Slavery never ended, it changed and evolved. Slaves used to know they're slaves, today most don't.
 
-I have 7 hours of school, work until 5:30pm and then homework the rest of the night. I'm working overtime and not getting paid for it. AND teachers act like their class is my ONLY CLASS. Homework extends the school day into kids' personal lives.
-
-Social media has convinced so many people that they deserve the best without becoming better.
-
 Keeping others happy is not the safest way to maintain connection. Apologizing when not at fault is not safer than setting boundaries.
-
-Selling your soul has never been easier due to social media
 
 Tolerance and apathy are the last virtues of a dying society. When men grow too civilized to defend what made them strong, decay becomes their destiny. When virtue dies, civilisation follows
 
@@ -512,8 +435,6 @@ If it's bare minimum, why can't the same energy be given back?
 Dear men, do not become someone else's retirement plan.
 
 Only insecure people insult anybody.
-
-Never change who you are just to fit in.
 
 If buying isn't owning, then piracy isn't stealing
 
@@ -527,9 +448,7 @@ Parents will compare children to other children, yet get offended when compared 
 
 Raising children does not mean training them. "Good kids" are often just scared kids with no boundaries.
 
-Men need women. Women need men. Complementary sexes should not be competing for superiority.
-
-Acknowledging somebody else as equal and giving them equal rights doesn't mean you lose a bunch of yours. Giving equal rights to a minority does not mean taking away the majority's rights. It means eliminating any unearned privilege.
+Acknowledging somebody else as equal and giving them equal rights doesn't mean you lose a bunch of yours. Giving equal rights to a minority does not mean taking away the majority's rights. It means eliminating any unearned privilege or better yet : elevate everyone to the same standards.
 
 Some people simply don't have the luxury of being helpful because they're instantly seen as threats. Some people just can't get away with even half the stuff other groups of people do.
 
@@ -555,23 +474,17 @@ A villain will always be a villain if the hero is telling the story.
 
 Never make deals that can, indirectly even, be used against you.
 
-Two leaders can be equally smart & decisive. The one with better metacognition uses their intelligence better.
-
 Read a book you don't care about so you can write an essay you don't care about so you pass a class you don't care about. Completely ruins the point of reading
-
-If you think you're immune to propaganda, you've fallen for propaganda.
 
 A life built on avoidance will eventually feel like betrayal; from the inside.
 
 If we know their names, then they're not the ones pulling the strings
 
-Moments after birth, they decide your name, religion, nationality and sect, and you spend the rest of your life defending what you did not choose.
-
 When kids look up to great scientists the way they do to great influencers & celebrities, civilization will jump to the next level.
 
 Conformity is dangerous because it doesn’t feel dangerous.
 
-If they're not trying to make you stay, perhaps they're simply waiting for you to leave
+If they're not trying to make you stay, perhaps they're simply waiting for you to leave.
 
 Nothing more ironic than people trying to find the right person when noone is willing to be the right one.
 
@@ -583,21 +496,17 @@ Normalize not having an opinion on things you don't understand.
 
 The further society drifts from truth, the more it will hate those who speak it.
 
-A religious person will do what he is told, no matter what is right. A spiritual person will do what is right, no matter what he is told.
-
 Knowledge and ego are directly related. The lower the knowledge, the higher the ego.
 
 The ruling class fears education because it makes obedience impossible. That's why they modern schools look like jail systems, generating obedient workers, not independent thinkers.
 
 Capitalism is based on the ridiculous notion that you can enjoy limitless growth in a closed finite system. In biology, such behavior of cells is called 'cancer'.
 
-Show me a capitalist, and i'll show you a bloodsucker.
-
 If you're not careful, the media will have you hating on the people who are being oppressed, and loving the people who are doing the oppressing.
 
 Once you got through your worst times alone, you really don't care who stays in your life anymore.
 
-It's always "my son is a docotr", and somehow never "my son is happy"...
+It's always "my son is a doctor", and somehow never "my son is happy"...
 
 People will accept the most outrageous nonsense if it is repeated often enough.
 
@@ -607,19 +516,17 @@ When you appreciate a virtue but don't act towards it, you pay the cost of its a
 
 Human connection, love & attachment are a double-edged sword. Love, meaningful attachment, requires vulnerability. But vulnerability leaves you open to pain and heartache. So if you never open your heart, you can never feel one of either the greatest or worst feelings a human being can feel. Most people are in love with the idea of being in love, not love.
 
-It's not just a necessity, it's inevitable. Either capitalism kills us, or we kill it. There isn't any other way.
-
 Why do we hate just the fascists but ignore the system that puts them in charge?
 
 Sometimes you feel replaceable not because you're small, but because you poured your whole heart into people who only gave fragments back, you showed up fully while they showed up when convenient, you cared deeply while they cared when it benefited them. Slowly you start believing that their lack of effort meant a lack of worth in you, it's never you, it's them - people too empty to value what's full. You're not replaceable, you're just misplaced.
 
-It's safer to dream you're a misunderstood genius than risk being nobody. That's how media hikack our minds, people defend their problems harder than their dreams.
+It's safer to dream you're a misunderstood genius than risk being nobody. That's how media hijack our minds, people defend their problems harder than their dreams.
 
-The child who is not embraced by the village will burn it down to feel its warmth
+The child who is not embraced by the village will burn it down to feel its warmth.
 
 Never put all your eggs in one basket.
 
-Capitalism's greatest achievement is convincing people that their identity lies in their consumption
+Capitalism's greatest achievement is convincing people that their identity lies in their consumption.
 
 "When Gregor Samsa discovered that he turned into an insect, his first concern was not to be late for work..."
 
@@ -627,23 +534,13 @@ Work so hard that everyone's biggest flex is that they used to know you
 
 If you don't have to make a decision about something, then don't
 
-Silence reveals true loyalty, see who checks when you vanish
+the deeper you seek, the less they let you speak.
 
-the deeper you seek, the less they let you speak
+Educate the children & it won't be necessary to punish the adults. But that doesn't mean treating the children(especially boys) as future threats, nor does it mean to tie their worth to how much they're willing to do without holding expectations; and it definitely does not mean tying their worth to how well they benefit other groups' businesses. Educating the children means you teach them to treat everyone equally, fairly & respectfully; so that noone thinks their evil actions are justified.
 
-educate the children & it won't be necessary to punish the men
+a loss that makes you humble is better than a win that makes you arrogant.
 
-a loss that makes you humble is better than a win that makes you arrogant
-
-words only hold power if given weight by the mind
-
-the closer you get to god, the further you go away from religion
-
-As a software engineer when I hear the term "alpha male" I think an early version of a male that's lacking core features.
-
-They divide art from math & science, demonizing creativity so that you can never truly imagine technology free from oligarchy & violence
-
-Monkeys are a lot smarter than humans because if a monkey suggested the concept of capitalism, the other monkeys would just club him to death
+Monkeys are a lot smarter than humans because if a monkey suggested the concept of capitalism, the other monkeys would just club him to death.
 
 Free speech is my right to say what you don't want to hear.
 
@@ -656,19 +553,13 @@ The people with 99 donuts convinced the people with 1 donut that the people with
 
 The problem with humanity is : we have paleolithic emotions, medieval institutions, and god-like technology.
 
-Modern social media masculinity just says "hold onto your pride at all costs"
-
-The death of human empathy is one of the earliest and most telling signs of a culture about to fall into barbarism.
-
-Religion is adult people fighting about who has the best imaginary friend 
+The death of human empathy is one of the earliest and most telling signs of a culture about to fall into barbarism. Feminism is doing a real good job at reducing any awareness for men & boys of this world, ultimately looking at them in condescending views just so that women aren't stepped out of the victim card they should have lost long since the 2000s. Selective empathy is no empathy. That's just cultism.
 
 Capitalism has invented something called "Cost Of Living" where your very existence is an ever-inflating expense that you must overcome to just survive.
 
 when exposing a crime is treated as a crime, you are being ruled by criminals
 
 War is mutually assured destruction. So much of what we do is simply for the love of hatred
-
-Social Media has automated lying and plastic personalities
 
 Never sign a contract where the other party will benefit by breaking it
 Never sign a contract where the other side gets rewarded for breaking it
@@ -679,107 +570,93 @@ United we stand, devided we fall. We keep falling for it
 
 Every time I  hear someone say. "I am an alpha male," I know they are the insecure one.
 
-belief is the enemy of intellect, faith without question is cultism
+belief is the enemy of intellect, faith without question is cultism.
 
-public disrespect & private apologies don't mix
+public disrespect & private apologies don't mix.
 
-its never good to idealize someone. its a mistake that both men and women do. and it's a road to disappointment. thats for sure.
+its never good to idealize someone. it's a mistake that both men and women do. and it's a road to disappointment. that's for sure.
 
 I don't need sympathy. I need to know that my pain is not pointless.
 
 Arguing that you don't care about the right to privacy because you have nothing to hide, is no different than saying you don't care about free speech because you have nothing to say
 
-a society that prefers safety over freedom will lose both
+a society that prefers safety over freedom will lose both.
 
 Those who give up essential liberty to purchase minimal temporary safety, deserve neither liberty nor safety
 
 They watch us. They study us. They make plans. They want us to believe them, to trust them, to follow orders...to obey
 
-those who sleep in democracy will wake up in dictatorship
-
-without indoctrination to children, religions cannot survive
+those who sleep in democracy will wake up in dictatorship.
 
 People think they make choices, they think they will steer right or left. but they didn't build the roads. The big choices already got made for them a long time ago.
 
-What's the weirdest thing society accepts as normal? The acceptance of the inevitable collapse of human civilisation due to the insatiable greed of a few rich people.
+What's the weirdest thing society accepts as normal? The acceptance of the inevitable collapse of human civilization due to the insatiable greed of a few rich people.
 
-You can't be a horrible person and then hide behind religion.
-
-Capitalism is the extraordinary belief that the nastiest of men for the nastiest of motives will somehow work together for the benefit of all
+Capitalism is the extraordinary belief that the nastiest of people for the nastiest of motives will somehow work together for the benefit of all
 
 When corporations fail the get bailouts. When we fail, we get shamed.
 
-Religion was invented at a time when people had no scientific knowledge and couldn't even explain basic natural phenomena. Today, it still exists because it's the greatest coping mechanism ever created.
-
 Don't listen to every elder's advice, even fools grow older. Voting should be based on intelligence, not age. Age alone does not make wisdom, it only measures survival. Many live long not because they were wise but because fortune was kind or fate was merciful. A crown of grey hair can disguise an empty mind, time may teach some but it only drags others forward without changing what they are, and to mistake their years for mastery is the first step toward your own downfall. Some elders speak from scars but others speak only from fear, regret and ignorance, to follow them blindly is to inherit their mistakes. True wisdom is not found in years but in clarity, in observation, in the courage to question what has always been told, respect the years but test the words
 
-Your work your life away and get cash, cash that cannot buy back what the job takes. And the profit is collected by someone else.
+You work your life away and get cash, cash that cannot buy back what the job takes. And the profit is collected by someone else.
 
-the poor die defending borders, the rich cross them for vacation
+the poor die defending borders, the rich cross them for vacation.
 
-Proximity does not equal friendship
+Proximity does not equal friendship.
 
 Build your own dreams, or someone else will hire you to build theirs.
 
-Legal does not mean right.
-
 Religion is the opium of the people. It comforts the poor but keeps them asleep, making their chains feel lighter so they never break them. It teaches them to wait for an inexistant heaven instead of changing the already existing planet, just to serve the powerful instead of challenging them, until the injustice becomes eternal.
 
-Mankind invented the atomic bomb, but no mouse would ever build a mousetrap
+Mankind invented the atomic bomb, but no mouse would ever build a mousetrap.
 
 Price does not mean value. Prices reflect the ability to pay, not actual need or systemic importance. Markets inevitably prioritize luxuries & ignore essentials. Markets ignore what can't be bought.
 
-Telling your child that they will burn in hell if they don't believe in your religion is psychological abuse
+People need no proof to believe a lie, but demand endless proof to accept the truth.
 
-People need no proof to believe a lie, but demand endless proof to accept the truth
+Honesty without kindness is brutality. Kindness without honesty is manipulation.
 
-Honesty without kindness is brutality. Kindness without honesty is manipulation
-
-We live in a world where the smart have doubts & the fools are full of confidence
+We live in a world where the smart have doubts & the fools are full of confidence.
 
 ένα από τα πρώτα πράγματα που κοβονται στα σχολεία είναι τα γέλεια
 
-If you think trillions of dollars worth of propaganda did not work on you, it worked on you
-
-Fear is temporary, regret is forever
+Fear is temporary, regret is forever.
 
 Wake up, go to work, buy things you don't need, to impress people you don't like. This isn't life.
 
 If It Doesn't Break, They'll Convince You Its Out of Date.
 
-Men grow being tough how to treat women. Women grow up being tought what to expect from men. Men are tought to earn love, not to receive it.
+Men grow being taught how to treat women. Women grow up being taught what to expect from men. Men are taught to earn love, not to receive it. And then they wonder why young men fall to toxic influencers...when the whole framework literally only cares about one side exclusively.
 
-the purpose of propaganda is to make one set of people forget the other sets of people are human
+the purpose of propaganda is to make one set of people forget the other sets of people are human.
 
 Only when the last tree has been cut down, the fish been caught and the last stream poisoned will we realize that we can't eat money.
 
 It's easier to fool the people than to convince them they've been fooled.
 
-Your life, their war
+Your life, their war.
 
 When you're accustomed to privilege, equality feels like oppression.
 
 War is young men dying and old men talking. War is when the young and angry are tricked by the old and bitter into killing each other.
 
-Charity is the failure of policy
+Charity is the failure of policy.
 
-If govt found Gold at ur backyard its govt property but if govt found drvg at ur backyard, its ur property.
+If govt found Gold at your backyard its govt property but if govt found drugs at your backyard, it's suddenly your property.
 
-Chains are most effective when you convince the prisoner they are jewelry
-
-Empathy is lost when the world revolves around who makes more money
+Chains are most effective when you convince the prisoner they are jewelry.
 
 Capitalism is giving money to the rich in order to stay out of jail.
 
 Thinking is difficult - that's why most people judge.
 
-If you want to learn who rules over you, simply find out who you are not allowed to criticise
+If you want to learn who rules over you, simply find out who you are not allowed to criticize.
 
 Most people don't actually like learning anything new, they just like information that confirms their confirmation bias or validates their reality or a perspective they already have.
 
-One apple fell and the whole world knew the meaning of gravity but million of bodies fell and yet nobody knows the meaning of humanity...
+One apple fell and the whole world knew the meaning of gravity but million of bodies fell and yet nobody knows the meaning of humanity...men still get no say whether to go through the draft or not, men still fight wars, lose people, lose themselves, blood, limbs, organs, overall health & the mind; all for fights no man knows the point of, all because society told men they are expendable, sacrificial, all of this hell just for the same men's sacrifices & casualties to be thrown in the drain and never recognized; because men never be the victims for a system they never chose to build or maintain...can they? It's all about improving women and children...HELL it's slowly turning women and girls for the near future...
 
-Learning to stay calm when feeling disrespected is a different type of growth
+Learning to stay calm when feeling disrespected is a different type of growth.
 
 Convenience/Pleasure is the oldest trap in the book
 
@@ -795,13 +672,13 @@ It was neither possible nor necessary to educate people who never questioned any
 
 Judge a man by his questions rather than his answers
 
-The most succesful lie in history is the one that's still being believed today
+The most successful lie in history is the one that's still being believed today.
 
-They teach us to memorise answers so as not to question the questions
+They teach us to memorize answers so as not to question the questions.
 
-Try to get what you like, or you will end up liking what you get
+Try to get what you like, or you will end up liking what you get.
 
-Arrogance is thinking you will go through life without anyone saying anything you don't agree with
+Arrogance is thinking you will go through life without anyone saying anything you don't agree with.
 
 Executive dysfunction & laziness are not the same
 
@@ -809,35 +686,27 @@ Tolerance will reach such a level that intelligence will be banned so as not to 
 
 Show the untouchables just how touchable they are
 
-We cannot solve our problems with the same thinking we used when we created them
+We cannot solve our problems with the same thinking we used when we created them.
 
 The revolution will not be televised, it will be live.
 
-Everything around you was made by people that were no smarter than you
+Everything around you was made by people that were no smarter than you.
 
 If the news is fake, imagine how bad History is
 
-Society may increase volumes, but not the logic of its arguements
+Society & its reform movements (each one of em hating the other) may increase volumes, but not the logic of its arguements.
 
-Our mature years are dictated by the our behavior in our immature years
+Our mature years are dictated by the our behavior in our immature years.
 
 People only change when they face consequences.
 
 If you knew the plane was going to crash, would still board just because you spent a lot on the ticket?
 
-In chess, white & black are bitter enemies but the ones who move the pieces are close friends
-
 Being hated by idiots is the price you pay for not being one of them.
 
-A child educated only at school is an uneducated child
+A child educated only at school & college is an uneducated child.
 
-A person's true character is revealed by how he treats others who can do nothing for him
-
-The longer the explanation, the bigger the lie
-
-Whatever happens to anyone, has been waiting to happen since the beginning of time
-
-If you're the smartest person in the room, then you're in the wrong room
+A person's true character is revealed by how he treats others who can do nothing for him.
 
 Crime is only illegal when the common man does it
 
@@ -845,43 +714,25 @@ Morality isn't a privilege, it's a choice.
 
 Usury isn't profit, lies aren't diplomacy, cheating isn't cleverness
 
-Religion supresses thought and feeds on fear
-
-Why does God let tyrants rule & innocents suffer?
-
 Would you accept a man beating you just to apply medicine later?
 
-Religious theories protect the rich & powerful
-
-God is man-made, a comfort in crisis
-
-Even if you earned it, you still owe
-
-Religion produces sinners that judge other for sinning differently
+Even if you earned it, you still owe. But that doesn't mean only you or your group of people owes because of some history's wrong-doings disguised in guilt & shame you never deserved, EVERYONE owes.
 
 Regulation of society makes unpaid actors in a script noone wanted to write
 
-Kidnapping children is not what great nations do
+Inspite of all the problems, there's light at the end of the tunnel and it's probably another train coming towards us.
 
-Inspite of all the problems, there's light at the end of the tunnel and it's probably another train coming towards us
-
-When money is easy to make, society beings to break
-
-Good dictatorship is better than corrupt democracy
+Good dictatorship is better than corrupt democracy.
 
 Live a monster or die a good man? Weight of guilt or freedom of denial?
 
-If people don’t appreciate you at your lowest don’t allow them to at your highest
+If people don’t appreciate you at your lowest don’t allow them to at your highest.
 
-The escape to AI will lead to the introduction of brain gyms
+The escape to AI will lead to the introduction of brain gyms.
 
-Capitalism creates problems and then sells the solutions
-
-We live in a society that's reactive rather than proactive
+Capitalism creates problems and then sells the solutions.
 
 We live in an evil world because evil is tolerated instead of destroyed.
-
-Far right conspiracies are whimsical nonsense & far left conspiracies are major forgotten historical events
 
 I can take a joke. I can't take disrespect disguised as a joke. There's a differnece.
 
@@ -891,11 +742,11 @@ Some people speak from reaction. Others speak from reason. Only the latter deser
 
 We feed attention but hunger cries alone.
 
-If she won't accept you in her prime, don't accept her in her decline.
+If one won't accept you in their prime, don't accept them in her decline. This isn't directed just at women. But it's unbelievable how people seem to defend 30s women (& some men) who complain they can't find perfect partners. Being in that age means you're settling, there's no two ways about this. Your love should be ANYTHING but unconditional, don't settle for less.
 
 Greed is behavior worth being publicly shamed for
 
-Kindness is being taken advantage of. Only be a good person to the ones that reciprocate the same energy.
+Kindness is being taken advantage of. Be a good person only to the ones that reciprocate.
 
 People will come to love their oppression, to adore the technologies that undo their capacities to think.
 
@@ -914,7 +765,7 @@ He who lacks the courage to risk his life for freedom deserves to be a slave.
 If you're in position of authority you don't have to justify yourself and in fact, with difficult people you shouldn't : adding justification just gives room for counter-argument. You don't have to argue, just state facts
 
 If you're attractive, that's confidence. If you're unattractive, that's arrogance.
-If you're attractive, it's innocent until proven guilty. If you're unattractive, it's guilty until proven innocent.
+If you're attractive, it's innocent until proven guilty. If you're unattractive, it's guilty until proven innocent. Looks are everything.
 
 2000 : The internet provides an escape from reality.
 2026 : Real life is an escape from the internet.
@@ -926,8 +777,6 @@ When you live for others, you slowly lose your own dreams.
 If the news is so fake imagine how bad the history is.
 
  "I need privacy, not because my actions are questionable, but because your judgement and intentions are." 
- 
-They'll act like you changed. No, you just stopped making yourself easy to use.
 
 Don't reopen doors that you closed for a reason.
 
@@ -942,15 +791,4 @@ For Voltaire, intelligence is flexible; stupidity is rigid. The wise listen for 
 You don't get freedom peacefully, anyone who is depriving you of freedom isn't deserving of a peaceful approach. The only way you can achieve peace is to eliminate those injustices. The oppressor is not going to eliminate them, he's going to keep talking pretty but still continue to practice those inhuman deeds.
 
 “No” is a complete sentence  
-Boundaries protect you — always use them.  
-  
-Be careful who you share your dreams with  
-Some people can’t handle your light.  
-  
-Don’t try to please everyone  
-It’s impossible, and it destroys self-worth.  
-  
-Take responsibility for your actions  
-Accountability builds strength and respect.
-
-But if a woman withholds sex as a tool to control you. She doesnt love you.
+Boundaries protect you — always use them. 

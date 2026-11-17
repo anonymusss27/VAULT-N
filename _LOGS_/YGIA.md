@@ -5,7 +5,11 @@ Vaseline is made from patrolium, avoid it
 
 walking & lifting >>>
 
+improve smell
+
 maasai jumping
+
+beef heart
 
 # Here are science backed ways to become healthier:  
   
