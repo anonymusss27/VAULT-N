@@ -1,5 +1,162 @@
 Hot take : Gender reveal should be illegal all over the world. It used to be the East aborting young girls, now it's the West doing the same thing but with boys. Not to sound controlling, but you are not fit to be parent if you think your child's chance at life is yours to choose simply because of its gender, even if you're the one who gives birth. If you didn't know the gender of the baby, you would never consider aborting unless your life was at risk, which is how I think it should be.
 
+Feminism : take the issues affecting the smallest minority of women and make it look like a majority, while the issues affecting the majority of men will either be taken for granted or not acknowledged at all because of "centuries of oppression" and try to sneekily justify misandry in the process too. And simultaneously have the audacity to pretend like any negative behavior from their side just comes from being the victims.
+
+Masculinity is fragile because we let women define it
+
+there are women out there who genuinely think marriage benefits men.
+
+When women have preferences, we call them standards. When men have boundaries, not even preferences, we shame them.
+
+They NEED the men uneducated, submissive, dished aside and mocked on, so they waste a life doing all the back-breaking work trying to prove their worth to a bunch of cowardly entitled females who never seem to run out of candy.
+	That's the only way feminism can work. If men were equally represented in education, dating, all KINDS of support, health & so much more...women would prove complementary at best.
+And that's my view : equally important but complementary. There are biological differences and there are obvious barriers to boys that we don't seem to gaf about...
+
+Why do women HAVE to WIN for dumb feminists to realize that equality has long been achieved. They literally actively advocate for more and more previleges for women and girls, sometimes not even hiding it. And they all know that men and boys are half the population, just as capable as them, yet their attitudes imply that the natural order of things is women dominating lol.
+
+It's not in women's biology to tend to see things from their perspective only. It's learned, acquired and entertained during childhood and adulthood.
+
+Legacy is not something everyone should believe in, often it's just another word for ego. It's a word everybody grabbed onto and now it's used to justify pointless things and actions. After all, everyone is simply experiencing life and we are all going to die. It's going to be over. Who cares about legacy after that?
+
+If hormones are an excuse. Be careful because grape will become very legal very fast. 
+
+If a woman truly respects a man, she will break all rules to be with him. Otherwise she will put up rules to keep the man out of her life. So next time a woman makes excuses, remember she isn’t intereested
+
+Opposing extremes, each find the opposite group's views just as abhorrent as the latter finds the former's. What distinguishes the independent, is that he's prepared to defend everyone's right to say what they think and he wants to have a discussion about it, while the narrow-minded lenses think that the spreading of ideas they don't agree with is dangerous, and in most cases they try to frame it like that too.
+
+The gender swap test is undefeated.
+
+Marrying without a prenup is like skydiving without a reserve parachute
+
+feminist games : "This is just another "this turned out successful so now we need to inject our wants into it until its ruined" moment in the industry."
+
+Embarass a man in front of everyone and he'll defend the mistake with his life. Pull the same man aside and say it alone and he'll fix it by morning. Same man, same mistake, opposite result. A prophet once had to tell a king he'd done a terrible thing. Kings killed men for less. He didn't accuse him in front of the court. He told him a story about a rich man who stole a poor man's only lamb and let the king judge. The king raged at the man in the story and then the prophet said, that man is you, and the king admitted it. In public, a man hears the crowd, not the correction. He fights for his name. Alone, there's nothing to defend, so the same words land as information. A man never defends the mistake, he defends his name. So pull people aside. A man can change in private what he would die defending in public.
+
+I can only imagine how many people would be against Lindsay if she was a man
+
+I like how the feminist response to the education crisis affecting boys is to teach them that doing housework isn't a bad thing, instead of actually addressing the issues that systematically leave them behind lol. Imagine if we told girls in the 60s that 50% of the population (women) not being represented in education isn't actually a bad thing and that they can show their value in other ways by doing housechores and bearing children.
+
+“Welcome to the game of “Double Standards,”  
+Where the rules are fluid and in the end no one wins, but time is wasted.”
+
+imagine seeing a picture of a happy family and saying "I don't want that"
+
+Feminism has weaponized a woman’s natural childlike nature.
+
+Patriarchy = sathan of fallacy When people use "patriarchy" as a "Satan-like" figure, they are treating it as an omnipresent, malevolent force that is responsible for all social ills. This becomes a fallacy when:  
+​It is Unfalsifiable: If every good thing is seen as a "trick" of the system and every bad thing is "proof" of the system, the argument cannot be proven wrong.  
+​It Removes Agency: It suggests that individual men and women have no choice in their actions because "The System" (the Satan figure) is controlling their thoughts and behaviors.
+
+most people do not understand the language they use, they are just repeating what they have heard from someone else.
+
+LEAVE. Giving excuses is a form of lieing and is a waste of your precious time. They are just keeping you around to use you and to keep you from having sex with anyone else though they don't want to have sex with you. Most of the time people who give excuses to not have sex with their partner, are cheating, hiding that they have an STD they got from cheating or hiding their true sexuality from you. They can also be growing a new relationship and waiting for it to be serious before cutting you off and so they are saving themself for the other person.
+
+One thing I think is significant is how some feminists desperately try to redefine misandry as internalized misogyny.
+
+Young boys grow up hearing: "protect women", " respect women ", "provide for women", "Never hurt women". Meanwhile nobody teaches: "How women should treat men".... Cold reality. They're only really taught how much they can get away with when it comes to men.
+
+I genuinely don't understand why so many people readily apply such a double standard. We don't explain the fact the more men are in leadership positions than women because "men are socialized to be leaders from a young age, and are held to a higher economic standard than women, so they naturally become leaders," we recognize that there are societal biases against women which make it more difficult for them to become leaders.
+	So how come when it comes to men falling behind in education, it's all "girls are socialized to do well in school from a young age, and are held to a higher academic standard than men, so they naturally become good students," rather than recognizing any possible societal biases against the ability for boys to succeed in school? It baffles me to see all these people parroting the same phrase with no self awareness.
+I think this goes deeper than what a lot of people here are saying.
+Society looks at men as a burden. When nobody else cares about you, why should you even care about yourself?
+It is difficult to try and exist better, when your existing is the problem in the first place a lot of the time. I think, whenever men and boys ask for equal treatment, feminists just seem to read it as an attempt to take away their rights & oppress them smh.
+
+"Women no longer need men as they can have a career and their own money without being a slave to men without being paid for the work they do in the house." So they really are in it just for the gold digging and manipulation at the end of the day.
+
+The only solution against evil and violent people are good people more skilled in violence. Though, it is important highlight that powerful people are the ones writing history, not the defeated. 
+
+The thing about misandry is we are so numb to it we don't always notice it at all. Misandry manifests in several different ways:
+1) Double Standards: like when women sexually harass or attack men it is often seen as amusing while the reverse would be obviously unacceptable.
+2) Expectations: men are expected to die in the event of a disaster to save women. Not only that but OkCupid did a little survey and found that 80% of their female customers for the men to have below average attractiveness.
+3) Misinformation: You ever hear such things as 'men think about sex every seven seconds' or 'boys need to be taught not to rape'? We live in a world full of misinformation and a lot of it is directed at men and masculinity. It isn't unusual to hear men being reduced to animals when it comes to their needs and wants.
+4) The thing is, I don't think feminism caused this. The only misandry I would hold feminists completely accountable for is patriarchy theory. That theory dehumanises men and a lot of what we see as feminist misandry can be traced back to that one bad apple. Think about it:
+5) Quotas come from the idea that these people have disadvantages that mean they can't get the job on their own merit.When it comes to women that oppressive force is deemed 'Patriarchy'.
+6) The idea that men are rapist animals comes down to the dehumanising effect of patriarchy theory. I mean if all men are oppressing all women then they're more like a force of nature than humans.
+It’s the bad apple in the barrel.
+TLDR: Patriarchy Theory is an example of Misandry that feminism is responsible for and the only one I would be comfortable holding all third wave feminists accountable for. Feminists say they don't hate men, they just name everything bad after them. And if you talk to members of the Klu Klux Klan, they’ll tell you they’re fine with Black people.
+Misandry is wrong for the same reasons misogyny is wrong. This is because it’s wrong to hate people simply due to their race, ethnicity, birth sex, etc. If you’re following any religion or ideology that makes exceptions for this golden rule, then it probably means you need a new one to follow. There's vanishingly little you can say that applies to all or even most men, or to all or even most women. In which case, hostility toward men or women in general makes no sense. What is not normal is having no sympathy whatsoever for men as a group, or liking them only after “taming” them with an ad hoc training. The moment you start reasoning “the only good man is x”, then you may consider yourself a misandrist: it means you don't trust men to do anything right without your guidance.
+
+Nothing seems to be fair until everything is about her.
+The relationship is in danger if only she is unhappy.
+The sex is complete only if she is satisfied.
+Her pleasure, her style, but you accept whatever she gives.
+Because hers is critical, only her way. You accept whatever and whichever style it's reciprocated.
+You inconvenience yourself for her, but she has has her boundaries when it's your turn.
+You can't find her unappealing, but she can be openly be disgusted by you.
+You can't complain when she is enjoying it.
+You can't ask for reciprocation if she is benefiting from the lack of it.
+
+basically, men have always been considered “expendable”. On average, people care about women and children, way less so for men.
+- When there’s lots of dead men (be it a war, a natural disaster, migrants, etc.), “It’s no biggie”.
+- If some women or children die, OTOH, we hear complaints and sympathy.
+This has always happened, but it has become even worse with feminism: insisting vocally on female suffering again and again, it has somehow “canceled” male suffering (for feminism men are “privileged”, have no problems, or their problems are always lesser than women’s). Just look at the media: you hear again and again about “femicides”, and seldom about men dying (although men die LOTS more). Just an example here from Italy (but it’s the same all over the West):
+- In 2017, 1029 people died on their job (and 94% of them were men = 967).
+- In the same year, around 100 “femicides” happened.
+So it’s like 10 men against 1 woman. Yet you hear about “femicides” all the time, but seldom about job-related deaths (because they are most men).
+This mindset is clearly demonstrated by this quote from Hillary Clinton (a cultured bright woman, mind you, not a woke teenager or a rabid feminist): "Women have always been the primary victims of war" ([source](https://www.snopes.com/fact-check/hillary-clinton-victims-of-war/ "www.snopes.com")). Of course she knows way more men die during a war; yet she thinks the female suffering is greater. Because, yeah, when men die is no biggie.
+We could say that the biggest deceit of modern feminism is amplifying female suffering and “forgetting” (or denying) male suffering. But when you look at real facts and data (not the unreliable feminist propaganda), you see men suffering is often bigger:
+- Men are killed way more than women.
+- Most suicides are men.
+- Most homeless people are men.
+- Men receive harsher sentences than women (for the same crime).
+- Practically all military deaths are men.
+- Men die younger.
+- Men are less likely to get an education, even less likely to receive support during it.
+- In case of domestic violence, almost 50% of the time the aggressor is female. Yet you always hear about “violent men”, and almost never about “violent women”.
+All points above have been widely proven (a quick search will find lots of data). Yet you seldom hear about them.
+Women in power are often as belligerent or despicable as men:
+- "Throughout history, queens were more likely to wage war than kings" - [Throughout history, queens were more likely to wage war than kings](https://qz.com/967895/throughout-history-women-rulers-were-more-likely-to-wage-war-than-men/ "qz.com")
+- Margaret Thatcher decided the UK would wage a war against Argentina, when they invaded the Falkland islands (1982). Thatcher isn’t exactly considered “soft” or peaceful.
+- In the USA, the Republican party has/had several female politicians espousing cringey ideas or supporting gun rights: Sarah Palin, Marjorie Taylor Greene, Lauren Boebert.
+- In Bangladesh, (female) Sheikh Hasina ruled for years assailing Bangladeshi democracy. Her rule was so awful that in 2024 the populace ousted her. [Bangladesh has ousted an autocrat.](https://www.economist.com/leaders/2024/08/08/bangladesh-has-ousted-an-autocrat-now-for-the-hard-part "www.economist.com")
+The idea that “women are morally superior to men” is yet another feminist myth. Virtue is in one’s character, not the gender.
+
+Anybody who says “patriarchy" I know they know nothing about what they're talking about. They might as well be talking about some supernatural force. It hurts men when it benefits the feminist talking points and benefits women when it is needed in the context of the conversation. It's such a terrible, transparent deception, and it only is ever used to blame men for women's terrible treatment of men. Women only choose feminism when it benefits them.
+
+The world is patriarchal if only the girlies don't surpass boys.
+
+"bro obviously women aren’t starting construction companies because they’re oppressed"
+
+"Now that women are earning their own money and no longer need to marry men to survive", yeah turns out women really are in business. It was always transactional, they be talking about love but then refuse to grow with a man who doesn't bring anything materialistic to the table.
+
+nobody has ever been on their deathbed wishing they worked more
+
+Telling older people where I’m going on my trip and their response is “oh I always wanted to go there” is my reason for going- time waits for no one.
+
+I am not implying that she is only interested in the financial stability of men; however, it must be said that she avoids relations with impoverished men.
+
+hard work can beat talent. Until talent decides to work hard
+
+anything that isn't centered around women is oppression apparently lmao
+
+"Oh no! The top 1% of men have it easier than the average woman, we live in a patriarchy!!!"
+
+"Educate your boys", only seems to apply when it benefits the women. The moment we ask for equal treatment at school, equal representation in education, equal scholarship opportunities, equal encouragement into academia & NOT back-breaking labor or just jobs that women simply won't do...suddenly it's the individual's choice at fault, not feminism. By that logic, women in STEM is a scam movement because it's "just women's choices". Just imagine if it was the other way around for a moment.
+
+"Men often get away with rape." There is a burden of proof for any crime, but when that standard is met, where is rape less prosecuted than any other crime? Is your iidea of "getting away" is not being able to destroy a man's life for an obviously false claim? Not immediately believing women without facts?
+
+The media seems too hellbent on criticising, condescending & demonising men & boys nowadays.
+
+Ask them what they’re bringing to the table apart from past trauma from multiple exes and mood swings
+
+"Male ego won't handle it", why don't you go through the same process without thinking it's humiliation then?
+
+"Erm, how do you know it's shit? You didn't eat it yet!"
+
+I suppose the leftists like this relationship, because it represents the relationships they have, and believe everyone should have. That of a simp man, and a woman that does whatever she wants, without responsibility, accountability, and consequences regarding the relationship.
+
+The truth is : if you're attractive enough, you can be as weird as you want.
+
+“My body, My choice” also covers the women that want large families. It's just that the methods of coercion are less direct.
+
+Having a child isn't the choice of the man forced upon a women, most often the women is who wants the child in the first place. If not that, it's a mutual decision. Nobody is "willing to go through this to have a child for them." They are having a child for themself and their partner. While the experience might not be pretty, the women still wants to do it. Men do not need to be grateful for a women bearing their child. Both the man and the women need to be grateful that they have a child, and that they were able to bring one into this world. And this is not to downplay women's hardships, a man can never get pregnant and experience the sheer pain & sacrifice needed for reproduction. He may experience similar or worse, but the exact same cannot be replicated.
+
+So when he was accused, his name was splashed ALL OVER the news. Now she wants to be protected? There shoupd be consequences, you don't get to have it both ways.
+
+Calling your spouse your best friend is fundamentally an effort to reduce the importance of your special other's importance in your life. It also encompasses conditional and transactional thinking at its core, which in my opinion is actually disrespectful to your husband/wife.
+
+It's funny that villains used to talk big shit but they wouldn't kill people, and now they'll kill people but they won't talk big shit.
+
 It'll never stop being funny how mid-30s women complain about social stigma against their age. They're allowed all sorts of shallow preferences : height, face, money, interests, sexual compatibility and so much more... But god forbid a man who has a preference for fertile age women with a healthy body who doesn't just want to settle after having all the fun in early twenties. The goal is to be the man a girl would "waste her twenties on". Anything later is just a trap for conditional love & exploitation. Sure, it's misogynist to call middle aged ladies "expired", but it's not like there was no thinking behind it.
 
 When you lie about something you don't want to lie about, your mind will justify it as truth
@@ -79,10 +236,25 @@ Before giving out any reaction, check if the person causing it is actually helpi
 is the new language of women, feminists & their soy-boy effeminate male matriarchy warriors
 
 Why is modern feminism romanticizing service & unreciprocated efforts to women 😭.
-Even the efforts that ARE to be reciprocated, they're tailored to cause the least inconvenience possible for the lady lol
+Even the efforts that ARE to be reciprocated, they're tailored to cause the least inconvenience possible for the lady lol. Next time just scream "my turn! my turn!" atp
 
 Imagine a society that trains women what NOT to do for another man and what expectations to keep...while teaching boys everything that has to be done for women, and somehow find happiness in unreciprocated efforts...while being told holding expectations is being shallow & misogynist...
 oh wait...it's the one we're living in 😭
+
+Going through periods isn't something to brag about btw
+
+"male ego"
+Women are allowed to freely boast about their achievements, victimhood and inconsequentially be overall horrible entitled human beings with always a second chance in sight, yet if a man even dares to challenge the whole gynocentric situation he's suddenly part of the problem
+
+Traditionally men were in charge of everything...from the worst responsibilities to the high end gloomy positions. Feminists looked at that and decided it's only fair if they take up space at the top...blaming men whenever someone asks them to take up space in any role that doesn't give them previleges...
+
+Hiding lack of accountability & responsibility behind basic empathy is the final blow to a highly efficient (though unequal) societal structure...thus society as a whole.
+
+"oh it's natural selection, we are made to be selective"
+Yeah so are men. And unlike the female crowd, as societal norms & expectations keep changing for the worse, especially for men, we are increasingly conditioned to suppress our instincts of attraction to give chance to mates just to be told to be okay with it...and they're actively encouraged to practice hypergamy too 🥀
+
+"ahh lemme make a brief reference to the tiniest of your issues to prove that I don't have obvious misandric ideologies"
+Hiding behind the myth that misandry only hurts feelings, some losers will eventually excuse things that cannot even be imagined right now.
 
 Feminism is acknowledging social injustice and only spreading awareness when it affects women. Feminism will always take away credit from male success, refuse accountability for female failure and always victimize themselves while men's suffering is downplayed for fun. Addy Lamar never invented wifi, even her work was based on another MAN's patent but the ladies won't skip any opportunities to slide in a woman's smallest contributions. Pretty privilege in men is considered natural selection whereas the moment women are affected by it it suddenly becomes an issue that needs fixing, arising from a supposed patriarchy and whatever invisible forces keep them back. But god forbid a man expresses frustration...then it's his fault or "the system he set up" at fault. "Just go to therapy", yeah touche : "just go to a gyno" then if you bitch abt your monthly aches.
 
@@ -651,6 +823,27 @@ Capitalism is giving money to the rich in order to stay out of jail.
 Thinking is difficult - that's why most people judge.
 
 If you want to learn who rules over you, simply find out who you are not allowed to criticize.
+
+A good woman will make you a millionaire but you have to be a billionaire first.
+
+Dieing for someone is easy but living for them is whats hard. And no one likes the thought of inconveniencing themselves anymore, and you see it all the damn time. Inconveniencing urself for someone and not expecting anytning in return is the highest form of love. Of course, expecting reciprocation is only fair, it's a necessary part of developing healthy bonds, but one-sided inconvenient gestures once in a while can go a long way.
+
+Modern feminism has been more matriarchal than equality tbh
+
+Rules for men going their own way:  
+Get physically fit.  
+Build financial independence.  
+Have a purpose. Develop discipline.  
+Set boundaries.  
+Stop chasing approval.  
+Build strong male friendships.  
+Become practically capable.  
+Improve your appearance and communication.  
+Develop emotional control.  
+Protect your time.  
+Have standards in relationships.  
+Be comfortable on your own.  
+Take responsibility for your decisions.
 
 Most people don't actually like learning anything new, they just like information that confirms their confirmation bias or validates their reality or a perspective they already have.
 

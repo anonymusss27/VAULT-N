@@ -9,7 +9,11 @@ improve smell
 
 maasai jumping
 
+
 beef heart
+
+bad breath fix :
+Simmer 1 teaspoon of cloves for around 10 minutes. Take off stove and strain to remove the cloves. Squeeze 1 orange & 1 lemon for taste 🫶🏻
 
 # Here are science backed ways to become healthier:  
   
@@ -24,6 +28,10 @@ Cook in stainless steel → Avoids non-stick coatings that may release harmful c
 Wash clothes with natural detergent → Reduces daily exposure to synthetic fragrances and endocrine-disrupting chemicals.  
   
 Use toxin-free toothpaste → Helps avoid unnecessary chemical additives that may interfere with your body over time.
+
+Avoid tea-bags, they release way too many microplastics
+
+Air fresheners disrupt your reproductive system by releasing chemicals never meant to be absorbed by the human skin. q
 
 osstivia
 
