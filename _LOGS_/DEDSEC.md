@@ -9,11 +9,14 @@ Digital Security
 
 Toolset : EMP Generator
 
+AI Lip reading
+AI Finger Motion reading (randomize pin keys)
+
 ### Internet
 
 ### Uncategorized
-
-USB Data Blocker
+AI can literally clone voices in audio calls. Keep safe words with loved ones and critical contacts.
+USB Data Blocker (usb has 4 pins, the inner 2 pins need to be covered as they are responsible for data transfer)
 
 Prevent wifi sensing
 

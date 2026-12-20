@@ -8,6 +8,9 @@ Milan
 Venice
 Rome
 
+#Japan
+Shimanami Kaido
+
 #Portugal
 Stairway to Heaven, Madeira
 
@@ -17,6 +20,15 @@ Lower Kachura Lake. Kutwal Lake / Haramosh Valley region. Mahodand Lake. Eagles 
 #India
 Road to Heaven Kutch
 Maravanthe Beach Karnataka
+# Here are 4 places you need to add to your India bucket list:  
+  
+🏝️ Lakshadweep – India’s Maldives  
+  
+🏔️ Sikkim – India’s Switzerland  
+  
+🕌 Rajasthan – The desert kingdom
+  
+🌴 Kerala – India’s tropical paradise
 
 # 10 days, 20 iconic Delhi eats — from butter naan rolls and momos to kebabs, chaap, butter chicken and chole bhature. Which one are you trying first? 👀  
   

@@ -3,11 +3,15 @@ Use copper tounge scrapper
 Long term fasting is what matters.
 Vaseline is made from patrolium, avoid it
 
+Drink pomegrenate juice daily if possible
+
 walking & lifting >>>
 
 improve smell
 
 maasai jumping
+
+eggshells as calcium supplement (boiled & blended)
 
 
 beef heart

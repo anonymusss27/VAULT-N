@@ -1,6 +1,98 @@
-Hot take : Gender reveal should be illegal all over the world. It used to be the East aborting young girls, now it's the West doing the same thing but with boys. Not to sound controlling, but you are not fit to be parent if you think your child's chance at life is yours to choose simply because of its gender, even if you're the one who gives birth. If you didn't know the gender of the baby, you would never consider aborting unless your life was at risk, which is how I think it should be.
+During an engaging public presentation in Phoenix, Arizona, Charlie Kirk addressed the fundamental tension between absolute government safety controls and individual liberty. He highlighted how modern society accepts everyday risks to maintain personal independence rather than adopting totalitarian safety measures. This discussion powerfully reinforces youth political engagement by teaching young conservatives to critically evaluate state overreach and value their constitutional freedoms.  
+The core argument focuses on why society rejects extreme restrictions like microscopic speed limits, recognizing that liberty inherently involves a calculated price. Kirk brilliantly dismantles the illusion of safetyism, using sharp logic to show how recent historical precedents of total lockdowns threatened foundational rights under the guise of protection. By weighing the benefits of freedom against the heavy cost of authoritarian control, he defends common-sense principles against bureaucratic interference.  
+This sharp cultural commentary deeply impacts broader U.S. political discourse by encouraging citizens to resist invasive policies that erode personal responsibility and self-governance. It serves as a vital reminder that preserving traditional American values requires constant vigilance against creeping government regulations and unwarranted mandates. Ultimately, the clip strengthens the conservative movement by inspiring audiences to stand firm for individual rights in the face of modern safety narratives.
+
+It's insane how mainstream misandry has been allowed to become. It's just gender swapped toxic masculinity.
+
+Women were so oppressed that men allowed them to oppose them
+
+patiarchies historically cared much more about women than they did for men
+
+My view on GTA 6 : The open-world is something never before seen, it really sets a new standard. There's like a sub-culture for everything on this massive map. However, story-wise, the game genuinely drops the ball. Jason is written by women for women. Good looking, ripped, no needs or wants. Just totally loyal and does whatever Lucia says and follows along without question. He has no real backstory or personality, just a soulless vessel. That would be fine if he was mysterious and maybe the main character that they flesh out slowly, but it never get’s better. No matter what Lucia does he just does not care or contest it. Very few men are like that and won’t be able to relate, and nor is he a man we want to aspire to be like, so it just sucks. Also, for a game that supposedly is the greatest in its history, refusing refunds to its players says a lot. If it had a different name, would you still want to play it after seeing an hour of ordinary gameplay? At the beggining of the game, The male character has a house on the beach, a car, a motercycle, and bascially doesnt have the stress of a 9-5. Then the woman gets out of jail and makes him lose all that to satisfy her desires. Thats not "teaching empathy", its telling men to throw away life goals for a woman.
+It's really interesting how many women have shown that they think being a good boyfriend is unconditional servitude, without any accountability. If you were to write a story about a woman as obedient as Jason in a relationship it would be considered a horror. It's 100% single women's written narrative who don't understand why they can't find a good man. It feels like the very fun-police GTA V made fun of, has now returned to make GTA 6 as an immature response.
+
+ngl, whenever I hear "Realism" in modern games, I think "Behavioral correction"
+
+Notice how when a movie/show comes out featuring an "empowered" girl-boss character, her character traits will nearly perfectly align with how a feminist would describe toxic masculinity. Over the past decade I’ve learned that feminists are fighting so hard to become the very men that they hate Feminists also call women who don’t hate men and stand up for them against misandry as “pick me” or a traitor And that it rings true that “nobody hates women more than women”
+
+We have convinced ourselves that answering to a corporation is freedom, while shaping a family is a limitation. In truth, the home is not a retreat from the real world; it is the workshop where the real world is built.
+
+Women trade like the British during colonialism, they'll give you a deal from hell and look you with a straight face and expect you to accept it. You can pay for all of my bills, and in return, i'll let you take me on a date. What kind of deal is that? Lol, the person taking out is doing the favour. Letting someone pay for your meal isn't doing a favor.
+
+Social media "mental health", mainly feminist crap sold to teenage girls, is a form of brainrot. Wdym everyone you don't like is a narcissist, every unpleasant experience is trauma, being able to read minds is bare minimum, having needs makes you codependent and wanting love & procreation is a form of "patriarchy"?
+
+They rob you with no mask and try to convince you still won the deal.
+
+Number one rule of feminist statistics… add or remove variables till you achieve the propaganda you desire
+
+A lot of leftists just parrot mainstream narratives without critically examining them. Even if their point is valid, relying on emotional appeals and moral outrage won’t get them far against someone who actually argues logically.
+
+One day even the last feminist will hopefully understand, that it's was never about gender. It has always been and still is about a position of power. Is it patriarchy because a king rules the country? No. Its monarchy.
+
+The majority of the top 1% are men. The majority of the bottom 20% are men.
+
+Hot take : Gender reveal should be illegal all over the world. It used to be the East aborting young girls, now it's the West doing the same thing but with boys. Not to sound controlling, but you are not fit to be parent if you think your child's chance at life is yours to choose simply because of its gender, even if you're the one who gives birth, that life is not at fault. If you didn't know the gender of the baby, you would never consider aborting unless your life was at risk or because you REALLY did not plan the conception, which is how I think it should be.
+
+My socially unacceptable and controversial take is that until we stop putting women, specifically relationships, intimacy & children with women, at the center of young boys' & men's minds, 
+
+you don't deserve what you don't reciprocate
+
+The man who chooses a woman over his purpose will eventually lose both. They start associating their worth with the approval of women, eventually associating other men's value through similar criteria. This causes all kinds of performative behaviors, whether it's Tate like misogynist losers or Liberal female victimizing crybabies.
+
+Political psicology ins't even a real science. Maybe they can tell us why leftists have such an obsession with blatantly lying about everything.
+
+A man in love is a danger to himself. Men are in love, women are in business. Unconditional love from a woman..only comes from a mother..and even that, is becoming rare.
+
+Is it possible that Anakin was the good guy all along, and George Lucas writing him as the bad guy was actually a psy-op to condition young men away from reactionary movements against corruption? But because current conditions of our own corrupt Republic are becoming so bad, the propaganda isn't working anymore. When young men are constantly told that we're the villian, it's no wonder we identify with Anakin. Maybe Anakin wasn't the villain after all. When you reframe the Jedi as liberal boomers & feminists it makes star wars so much more understandable
+
+George Orwell famously said, "Who controls the past controls the future. Who controls the present controls the past."
+
+The worst marriage advice I've ever heard?  
+	Happy wife, happy life.  
+I think it's terrible advice.  Because what people are essentially saying is, "Keep your mouth shut, do what she wants, and everything will be fine."  That's not a recipe for a happy marriage. That's a recipe for resentment and disconnection.  
+I'd like to offer an amendment:  
+	Happy spouse, happy house.  
+I think there's something beautiful about two people who genuinely take pleasure in each other's happiness. When your joy gives me joy, and my joy gives you joy, it creates this wonderful cycle where we're both invested in making each other's lives better.    
+Neither person should have to sacrifice their happiness to maintain the peace. A healthy marriage isn't about keeping one person happy at the expense of the other. It's about creating a life where both people have an opportunity to experience joy, and both genuinely want that for each other.
+
+Women "fought" to be everywhere they WANT to be. Men are everywhere they NEED to be.
 
 Feminism : take the issues affecting the smallest minority of women and make it look like a majority, while the issues affecting the majority of men will either be taken for granted or not acknowledged at all because of "centuries of oppression" and try to sneekily justify misandry in the process too. And simultaneously have the audacity to pretend like any negative behavior from their side just comes from being the victims.
+
+Women worked, owned property, received education, and even wore pants long before modern feminism. Many of the rights feminism takes credit for were either already developing or were ultimately enacted by male-led governments and institutions.  
+If feminism alone creates change, why has it struggled to gain traction in countries where those in power refuse to support it? Rights are expanded when activists push for them and when those with the authority to enact them choose to do so.  
+The question today is not whether feminism was historically necessary, but whether it remains necessary in modern Western societies where women already possess equal legal rights in voting, education, property ownership, employment, and political participation. Critics argue that modern feminism has shifted away from legal equality and toward cultural and social grievances, often portraying men as a class in a negative light. From this perspective, parts of the movement appear less concerned with equality and more concerned with assigning collective blame.  
+The irony is that we’re constantly told “the patriarchy” is responsible for women’s oppression, yet feminism itself emerged, organized, and succeeded within societies supposedly governed by that same patriarchy. If patriarchy is defined as a system of male dominance, then it was men within that system who passed the laws and reforms feminism demanded.  
+The historical reality is far more complicated than a simple oppressor-versus-oppressed narrative.
+
+Imagine an ideology which aims for gender equality and also defines itself as gender equality, by all the leaderships in organisations are held by men and the terms of equality centers men while women are allowed to be supporters and allies. Will feminists accept it just because it's also "defined as equality"? No, right? Then why expect everyone to accept a female centered version of equality (feminism) where only women take leadership and decide what counts as equality while men are just supporters and allies?
+
+I was a lifelong feminist and when I actually listened to someone I respected tell me about the origins and creators of the movement. It just made me realize it was completely political in movement. I do believe. I’m have similar or aligned viewpoints as some feminists. But the new wave of feminism combined with its roots just make me feel like it labels me with opinions I don’t believe. So I can still believe in gender equality without allowing myself to be swept into an organization that has vastly different viewpoints as me. Same reason why I will not call myself democrat or republican. Conservative or liberal. It creates an assumption. And I promise I don’t fit either cleanly
+
+even though this makes sense, the people that need to hear it will reject it just because it goes against what they are emotionally attached to. It’s like trying to reason your way out of an extreme emotion, such as hate. And the average woman hates men so you can’t really talk to them even if what you say makes sense.
+
+>Invade Men's Playspace 
+>Insist on making trash political self-injections
+>No profit 
+>Complains every time for not consuming their message 
+>Repeat with ZERO changes, accountability, blaming men instead
+
+In Clarksdale, Mississippi, legendary actor Morgan Freeman sat down for a classic interview featured on The Rubin Report to discuss race relations and national unity. He firmly rejected divisive labels like Black History Month, arguing that black history is simply fundamental American history. Freeman explained that the most effective way to eliminate racial division in society is to stop defining individuals primarily by race. Conservative voices frequently highlight this message to demonstrate that true equality comes from treating every person as an individual rather than a category. Promoting individual character over identity politics aligns directly with foundational American ideals. By focusing on shared human dignity, communities build stronger social bonds free from divisive political agendas. Emphasizing personal merit over group identity remains a cornerstone of lasting societal progress. Rejecting identity-based division opens up real economic and social opportunities for people of all backgrounds. Emphasizing a common national story allows every community to feel invested in America's continued success.  
+This discussion highlights how conservative principles prioritize individual empowerment, meritocracy, and national unity over identity politics. While far-left agendas focus on dividing citizens into groups, conservative solutions bring Americans together around shared values. Highlighting articulate perspectives from popular cultural figures provides compelling evidence for right-leaning advocacy campaigns. Championing a unified national culture helps protect community cohesion across the United States. Independent thinkers consistently resonate with messages that encourage unity and self-reliance over victimhood. Preserving patriotism and common purpose ensures that future generations thrive under equal opportunity. Focusing on shared goals empowers local organizations to focus on tangible community development. Upholding these timeless principles equips families with the confidence to pursue their own American dream.
+
+To quote Camille Paglia – an ex feminist who finally saw the light – “feminists don’t hate men, they just decided to name everything bad after them” (the dreaded “patriarchy”)
+
+Their comments ooze with ignorance. How about using all that rage and energy to learn something outside their bubble, instead of attempting insults that doesn't work?
+
+If I have no idea what I'm talking about it should have been easy for you to present any kind of counter-argument with a little more substance than "you have no idea what you are talking about".
+
+If you find a girl who expects the world, give her nothing. And if you find a girl who expects nothing, give her the world (with consent ofc)
+
+feminism used to be good.
+
+- Sexism is only tolerated if a woman does it. Then it's justified.
+
+If a man cant make one why pay child support
 
 Masculinity is fragile because we let women define it
 
@@ -985,3 +1077,15 @@ You don't get freedom peacefully, anyone who is depriving you of freedom isn't d
 
 “No” is a complete sentence  
 Boundaries protect you — always use them. 
+
+Women are human beings that hold dreams & aspirations, however, I cannot help but think how some ladies loudly cry about how difficult it is to balance pregnancy and career progression. And the term "cry" is generously used, because you are really running out of things to complain about when men worldwide are legally denied their bodily autonomy and forced to complete military service that spans 1-3 years, depriving them of precious career time, family time and mental health, experiences women will never have to nor have 
+
+How can we judge someone for their choices when we know nothing about their options?
+
+Why do you think that because you think it that means that it is correct without a doubt but maybe there could be an alternative perspective existing in the universe that you exist in as well. Just because your reality is pink doesn't mean that the world is pink!
+
+It’s not just your local bombastic, bugatti-driving podcast bro who wins from the gender war. 
+	A small army of organisations and so-called ‘masculinity experts’ line their pockets by stoking the fires of division and pitting women against men too.  
+Sensational headlines. Hysterical slogans. Fear-mongering, dehumanising rhetoric… and at the centre of it all, bogus research that twists and contorts methodologies, placing a thumb on the scale to get the answers they want.
+
+A system that exclusively benefits women is simply not a patriarchy.
