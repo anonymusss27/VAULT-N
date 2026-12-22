@@ -1,4 +1,4 @@
-[[Praxis]]
+[[PUBLIC ARCHIVE]]
 DEDSEC covers necessary modifications in certain aspects of our lives in order to prevent governmental control, spyware or any form of digital or physical access to 3rd parties, in order to gain individual control & safety over ourselves.
 
 While optional for most civillians, it is crucial for individuals who seek **complete** privacy & freedom due to governmental scrutiny, authoritarianistic environments or general need of freedom, privacy & protection from unknown parties.

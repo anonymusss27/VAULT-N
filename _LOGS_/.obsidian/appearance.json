@@ -1,4 +1,6 @@
 {
-  "cssTheme": "Red-Shadow",
-  "showRibbon": true
+  "cssTheme": "Willemstad",
+  "showRibbon": true,
+  "accentColor": "",
+  "theme": "obsidian"
 }

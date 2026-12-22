@@ -1,4 +1,4 @@
-[[Praxis]]
+[[PUBLIC ARCHIVE]]
 Use copper tounge scrapper
 Long term fasting is what matters.
 Vaseline is made from patrolium, avoid it

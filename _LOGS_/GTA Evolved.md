@@ -1,0 +1,1 @@
+GTA San Andreas is one of the most influenctial, controversial. popular & succesful video-games in history. With the release of GTA VI, I think it's time we gave it a faithful remaster before seeing what AAA slop Rockstar may have cooked for us.

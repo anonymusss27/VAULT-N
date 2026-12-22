@@ -1,6 +1,17 @@
-During an engaging public presentation in Phoenix, Arizona, Charlie Kirk addressed the fundamental tension between absolute government safety controls and individual liberty. He highlighted how modern society accepts everyday risks to maintain personal independence rather than adopting totalitarian safety measures. This discussion powerfully reinforces youth political engagement by teaching young conservatives to critically evaluate state overreach and value their constitutional freedoms.  
+[[PUBLIC ARCHIVE]]D
+uring an engaging public presentation in Phoenix, Arizona, Charlie Kirk addressed the fundamental tension between absolute government safety controls and individual liberty. He highlighted how modern society accepts everyday risks to maintain personal independence rather than adopting totalitarian safety measures. This discussion powerfully reinforces youth political engagement by teaching young conservatives to critically evaluate state overreach and value their constitutional freedoms.  
 The core argument focuses on why society rejects extreme restrictions like microscopic speed limits, recognizing that liberty inherently involves a calculated price. Kirk brilliantly dismantles the illusion of safetyism, using sharp logic to show how recent historical precedents of total lockdowns threatened foundational rights under the guise of protection. By weighing the benefits of freedom against the heavy cost of authoritarian control, he defends common-sense principles against bureaucratic interference.  
 This sharp cultural commentary deeply impacts broader U.S. political discourse by encouraging citizens to resist invasive policies that erode personal responsibility and self-governance. It serves as a vital reminder that preserving traditional American values requires constant vigilance against creeping government regulations and unwarranted mandates. Ultimately, the clip strengthens the conservative movement by inspiring audiences to stand firm for individual rights in the face of modern safety narratives.
+
+"We need equality!" Absolutely, let's give same prison sentences, equal custody, signing both men & women for the draft- "No, not that kind of equality"
+
+People stick with one political party and let that one box dictate all their opinions. It is okay to be progressive in one thing and conservative in another. Literally, women (&men) for once should think for themselves.
+
+I've seen more women mad at rumours that were never in the first place, than at Lindsay Clancy and her copycats who viciously murdered children.
+
+We need a polite way to say : "I'm not having this conversation with you because your entire understanding of the world is built upon so many layers of misinformation, that correcting you would require a complete factory reset of your world view" ?
+
+“Hypergamy isn’t real!!! I just have high standards!!!”
 
 It's insane how mainstream misandry has been allowed to become. It's just gender swapped toxic masculinity.
 
@@ -29,11 +40,16 @@ A lot of leftists just parrot mainstream narratives without critically examining
 
 One day even the last feminist will hopefully understand, that it's was never about gender. It has always been and still is about a position of power. Is it patriarchy because a king rules the country? No. Its monarchy.
 
-The majority of the top 1% are men. The majority of the bottom 20% are men.
+The majority of the top 1% are men. The majority of the bottom 20% are also men.
+"Men used to go to war", yeah and women became property once men returned home
 
 Hot take : Gender reveal should be illegal all over the world. It used to be the East aborting young girls, now it's the West doing the same thing but with boys. Not to sound controlling, but you are not fit to be parent if you think your child's chance at life is yours to choose simply because of its gender, even if you're the one who gives birth, that life is not at fault. If you didn't know the gender of the baby, you would never consider aborting unless your life was at risk or because you REALLY did not plan the conception, which is how I think it should be.
 
-My socially unacceptable and controversial take is that until we stop putting women, specifically relationships, intimacy & children with women, at the center of young boys' & men's minds, 
+	My socially unacceptable and controversial take is that until we stop putting women, specifically relationships, intimacy & children with women, at the center of young boys' & men's minds, take
+
+	The fact that we teach little girls to never settle for a man who doesn't meet their standards, but teach little boys that their worth is determined by their ability to meet a woman's standards should bother everyone.
+
+	A woman's lack of effort is not a sign for you to try harder.
 
 you don't deserve what you don't reciprocate
 
@@ -299,7 +315,13 @@ The gender disparity in elementary school plays a HUGE part. It was clear for me
 If misandrist women are just "bad people", then misogynist men are also bad people that simply need to be avoided. One is treated like a disease while the other is justified beyond reason. 
 Don't look for validation from these condescending femdom lovers. Just don't. Don't even ask for their opinion, don't get interested.
 
-If it's not a yes, it's a no.
+If it's not a yes, it's a no, or at the very least just an option that one doesn't want to explore yet. This isn't just about sexual consent. It's universal.
+
+They all cheat, just get yourself one that cooks, cleans & sucks dick.
+
+I women were judged by the same standards they use to judge men  : Height, Fitness, Humor, Income, Sacrifice, Hobbies & Emotional Control, almost all women would be considered failures.
+
+They will get pregnant by losers and then want winners to arrive and take care of them. I notice many modern women use the term "real men" to manipulate men into behaviors that exclusively benefit the woman but not the man.
 
 DO NOT FALL for it if a debater is making you feel the urgency to answer their questions or the need to prove yourself to them. Always have them as pathetic losers who are trying to victimize themselves or their allies. Don't even bother asking if they don't answer yours first. Ask a very simple mathematical question and if they respond with follow-up questions/points having ignored your initial test question, DON'T FALL for it and try to respond to their baits. Give a few chances for them to respond and if they keep doing red herrings or they answer but they follow it up with ANY extra unnecessary information, ask for a clean direct answer for the final time, otherwise don't even bother explaining, just wave goodbye and say you're no longer participating since they can't even answer a simple test question. Treat those effeminate losers like an annoying bitch, in a condescending tone, reject their insults & always prioritie your unanswered questions/arguments...or better yet ghost them irl & virtually too. Stand your ground and keep to your original question. If they try to move on, keep insisting. Otherwise end the debate and let them know how incapable they are for not being able to answer a simple yes or no question directly without follow up bs. If you notice a manipulator hasn't answered of your previous questions fully, directly, clearly without follow up comments, or not at all...keep insisting. Do not fall for it and never keep trying to prove yourself to them. Always always always keep asking yourself if you have anything to prove to the loser in front of you. If there's even the smallest bait that makes you wanna prove yourself, don't fall for it. Give a delay of a 1-3 seconds too to each andwer
 
@@ -308,9 +330,19 @@ Most feminists claim they want equality. In reality, they just want equality on 
 Feminism doesn't imagine an equal utopia. It imagines a matriarchal utopia on female's terms made to exploit men for their fantasies & pleasure...and the men conditioned to accept whatever crumbs are left and find happiness in serving...Using men in the transformation itself too btw.
 This sounds all too familiar...OH WAIT...it's literally patriarchy but with a pink color and better funding from campaigners lol. They'll essentially internalize male-inferiority and female-entitlement into young boys
 
-Funny how feminists will instantly mock you for being a "baby" due to only a certain % of them being insufferable entitled misandrist girls but then brag about their entire mission being bringing down the illusionary "patriarchy" along with the single digit % of men who actually hate women...
+Funny how feminists will instantly mock you for being a "baby" due to only a certain % of them being insufferable entitled misandrist girls but then brag about their entire mission being bringing down the illusionary "patriarchy" along with the single digit % of men who actually hate women...let's remember what % of young women hold a negative view of the male population : it was over 50%.
 
 Modern feminism is all about giving more and more privileges to society with the sole scope of leaving men out. And it's all under the guise of made-up victimhood and using historical sexism to guilt-trip society into accepting obviously unfair bs
+
+You can be socialist, a good person & intelligent. If you are a good person & intelligent, you're not a socialist. If you're a sociailst & a good person, you're not intelligent. If you're a socialist & intelligent, you're most likely not a good person.
+
+Our sons don't exist to serve women.
+
+Relationships are all transactional . True love is a made up fairy tale (ironically, mostly by men ) . No women truly love a man for no reason. It's about time men realized this and finally chased the life they deserve.
+
+Ask them a very simple basic question, and if you're immediately put on trial just for asking a question, wondering how you could ask any of that stuff, you're talking to a brainwashed human organism. When they say “Go and get educated” they’re really saying “I can't attack your argument so please allow me to attack you”.
+
+Social advice i'll never forget : "If you don't have anything nice to say, don't say anything at all." “Don’t yuck someone else’s yum” and just overal humility. One thing I was taught is that you should be shutting up as much as possible in formal environments or to people who treat you well. I’m not saying it’s universally applicable, confronting is important if the potential harm or genuine disagreements are there, but sensing when your turn to express yourself is slowly coming to an end is a very attractive thing for people who aren't assholes.
 
 One side is shamed into tolerating and tolerating
 While the other is empowered into being entitled, intolerant, demanding & proud of previleges
@@ -1078,7 +1110,15 @@ You don't get freedom peacefully, anyone who is depriving you of freedom isn't d
 “No” is a complete sentence  
 Boundaries protect you — always use them. 
 
-Women are human beings that hold dreams & aspirations, however, I cannot help but think how some ladies loudly cry about how difficult it is to balance pregnancy and career progression. And the term "cry" is generously used, because you are really running out of things to complain about when men worldwide are legally denied their bodily autonomy and forced to complete military service that spans 1-3 years, depriving them of precious career time, family time and mental health, experiences women will never have to nor have 
+Women are human beings that hold dreams & aspirations, however, I cannot help but think how some ladies loudly cry about how difficult it is to balance pregnancy and career progression. And the term "cry" is generously used, because you are really running out of things to complain about when men worldwide are legally denied their bodily autonomy and forced to complete military service that spans 1-3 years, depriving them of precious career time, family time and mental health, experiences women will never have to nor have.
+
+Men would gladly choose a shy, soft woman with 0 achievements over an arrogant "independent" career-focused woman. This is not up for debate and i can't say the same the other way around.
+
+I think men have become way too comfortable larping peace. You don't get to call yourself "peaceful" when you're capable of zero harm. It's the only option you have, which constitutes you as harmless, not "peaceful", my essential take from this being that training boys and teaching them violence doesn't inherently make them violent men or rapists, rather it's the misdirection of violent urges that causes these societal issues. Just imagine the priceless benefits if this energy was directed for societal benefit...
+
+"Maybe stop forcing women to have children and they'll stop complaining" NOBODY did. Birth rates are dropping below replacement, and if anything, for once, they could stop spreading their legs. Let's start with that.
+
+You can't be a national hero when you contribute something valuable (e.g. sporting events) but an alien immigrant when you simply work & provide for yourself instead of the people (or at least a subset of the overall population) that hate you for your origin.
 
 How can we judge someone for their choices when we know nothing about their options?
 
