@@ -2,11 +2,15 @@
 
 A COD Clone that actually shows what war really is, what it means for men, society & the human race's progression. Heavy inspiration taken from Spec Ops : The Line, The Forever Winter and the entire COD Franchise.
 
+
+STORY :
+
+
 Key Themes :
 - Propaganda & Indoctrination
 - Mandatory Conscription (Culturally at the very least)
 - War-time torture & crimes
-- Willful ignorance, obfuscation & minimization of modern warfare's implications on its soldiers by biased institutions & movements.
+- Willful ignorance, obfuscation & minimization of modern warfare's implications on its men by biased institutions & movements.
 - Politics' Role in Warfare
 - Unfair Depiction of "Good & Evil"
 

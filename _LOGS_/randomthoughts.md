@@ -1,7 +1,13 @@
-[[PUBLIC ARCHIVE]]D
+[[PUBLIC ARCHIVE]]
 uring an engaging public presentation in Phoenix, Arizona, Charlie Kirk addressed the fundamental tension between absolute government safety controls and individual liberty. He highlighted how modern society accepts everyday risks to maintain personal independence rather than adopting totalitarian safety measures. This discussion powerfully reinforces youth political engagement by teaching young conservatives to critically evaluate state overreach and value their constitutional freedoms.  
 The core argument focuses on why society rejects extreme restrictions like microscopic speed limits, recognizing that liberty inherently involves a calculated price. Kirk brilliantly dismantles the illusion of safetyism, using sharp logic to show how recent historical precedents of total lockdowns threatened foundational rights under the guise of protection. By weighing the benefits of freedom against the heavy cost of authoritarian control, he defends common-sense principles against bureaucratic interference.  
 This sharp cultural commentary deeply impacts broader U.S. political discourse by encouraging citizens to resist invasive policies that erode personal responsibility and self-governance. It serves as a vital reminder that preserving traditional American values requires constant vigilance against creeping government regulations and unwarranted mandates. Ultimately, the clip strengthens the conservative movement by inspiring audiences to stand firm for individual rights in the face of modern safety narratives.
+
+The ultimate measure of an intelligent civilization is not the intelligence of its machines, but the intellectual independence of its people.
+
+if you see a child in a piece of media and immediately think of pedophilia YOU ARE THE WEIRDO.
+
+I spent some time on Tik Tok to see what women are being fed about men. Its basically we are either useless, or dangerous. No talk about how men have literally built a society so safe and comfortable that they can spend their evenings sitting on their asses scrolling or making videos on how hard their lives are. the cognitive dissonance is remarkable...feminists always feel that a focus on men's issues is a threat to their cause. They never had more and they've never been mire unhappy. That says a lot.
 
 "We need equality!" Absolutely, let's give same prison sentences, equal custody, signing both men & women for the draft- "No, not that kind of equality"
 

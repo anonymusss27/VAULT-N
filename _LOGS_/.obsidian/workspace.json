@@ -14,12 +14,15 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "randomthoughts.md",
+                "file": "MODERN WARFARE.md",
                 "mode": "source",
-                "source": false
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "randomthoughts"
+              "title": "MODERN WARFARE"
             }
           }
         ]
@@ -57,7 +60,10 @@
                   "state": {
                     "file": "PUBLIC ARCHIVE.md",
                     "mode": "source",
-                    "source": false
+                    "source": false,
+                    "backlinks": null,
+                    "propertiesDisplay": null,
+                    "inlineTitle": null
                   },
                   "icon": "lucide-file",
                   "title": "PUBLIC ARCHIVE"
@@ -235,24 +241,24 @@
   },
   "active": "3e407dc3fb12002b",
   "lastOpenFiles": [
+    "randomthoughts.md",
+    "SiLENCED.md",
+    "YGIA.md",
+    "VAULT N - README.md",
+    "REVOLT.md",
+    "PUBLIC ARCHIVE.md",
     "BiO.md",
     "DEDSEC.md",
-    "SiLENCED.md",
     "Project Asgard.md",
     "MODERN WARFARE.md",
     "DEDSEC SOFTWARE.md",
     "{N} Language.md",
     "bio project.md",
-    "randomthoughts.md",
     "TRAVELS.md",
-    "PUBLIC ARCHIVE.md",
-    "VAULT N - README.md",
     "Untitled.canvas",
     "Project Shoey.md",
     "GTA Evolved.md",
     "Untitled 1.canvas",
-    "YGIA.md",
-    "REVOLT.md",
     "Praxis.md",
     "PERSONAL VENTURES.md",
     "Untitled.base",

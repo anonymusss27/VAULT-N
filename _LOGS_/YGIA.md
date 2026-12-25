@@ -16,6 +16,8 @@ eggshells as calcium supplement (boiled & blended)
 
 beef heart
 
+Collagen should be taken together with Vitamin C.
+
 bad breath fix :
 Simmer 1 teaspoon of cloves for around 10 minutes. Take off stove and strain to remove the cloves. Squeeze 1 orange & 1 lemon for taste 🫶🏻
 
